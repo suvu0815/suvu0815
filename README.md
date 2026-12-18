@@ -1,16 +1,51 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Souvik Kundu</h1>
+<h3 align="center">AI & ML Enthusiast | Python Developer | CSE Student</h3>
 
-<!--
-**suvu0815/suvu0815** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Building intelligent solutions with Python, Machine Learning and AI.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 🎓 B.Tech Student in Computer Science & Engineering (AI & ML)
+- 💻 Interested in Artificial Intelligence and Machine Learning
+- 🐍 Currently learning Python and Machine Learning
+- ❤️ Building **HeartGuard AI**
+- 🎯 Aspiring AI/ML Developer
+
+### 🛠️ Tech Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,html,css,git,github,vscode"/>
+</p>
+
+### 🚀 Featured Project
+
+**❤️ HeartGuard AI**
+
+An AI-powered Heart Disease Prediction Research Dashboard.
+
+- Machine Learning classification
+- Logistic Regression & Random Forest
+- SHAP Explainable AI
+- Interactive Streamlit Dashboard
+
+🔗 [View HeartGuard AI](https://github.com/suvu0815/HeartGuard-AI)
+
+### 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=suvu0815&show_icons=true&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=suvu0815&theme=tokyonight"/>
+</p>
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
